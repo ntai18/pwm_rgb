@@ -1,0 +1,6 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+duty do=0/256  la=0/256  duong=0/256
+duty do=32/256  la=0/256  duong=0/256
+duty do=64/256  la=32/256  duong=0/256
+duty do=64/256  la=32/256  duong=128/256
