@@ -20,6 +20,9 @@ Repository lưu trữ mã nguồn thiết kế FPGA và báo cáo môn **Thực 
 
 Toàn bộ cơ sở lý thuyết, sơ đồ khối, phân tích tham số, kết quả mô phỏng dạng sóng và thực nghiệm trên board được trình bày đầy đủ trong [**Báo cáo Thực tập cơ sở 2 (PDF)**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf) *(bao gồm cả nội dung file ràng buộc chân XDC ở Phụ lục C)*.
 
+
+![Ảnh chạy thực tế trên board Arty A7-35T](![Uploading image.png…]())
+
 ## Hướng dẫn chạy nhanh
 
 1. Mở project [`pwm_rgb.xpr`](./pwm_rgb.xpr) bằng **Vivado 2019.2** (đảm bảo đã thêm file ràng buộc chân `arty_a7_35_rgb.xdc` — nội dung ở Phụ lục C của báo cáo).
