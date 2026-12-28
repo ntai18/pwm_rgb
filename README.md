@@ -4,10 +4,9 @@ Repository lưu trữ mã nguồn thiết kế FPGA và báo cáo môn **Thực 
 
 - **Trường / Khoa:** Học viện Kỹ thuật Mật mã — Khoa Điện tử Viễn thông
 - **Sinh viên thực hiện:** Nguyễn Văn Tài (`DT070140` — Lớp `L01`)
-- **Giảng viên hướng dẫn:** ThS. Nguyễn Thanh Ngọc
 - **Phần cứng & Công cụ:** Board **Digilent Arty A7-35T** (`xc7a35ticsg324-1L`) · **Xilinx Vivado 2019.2** · **Verilog HDL**
 
-📄 **Báo cáo chi tiết đề tài:** [**Xem file `Bao_cao_TTCS2_PWM_LED_RGB.pdf` tại đây**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf)
+📄 **Báo cáo chi tiết đề tài:** [**`Bao_cao_TTCS2_PWM_LED_RGB.pdf`**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf)
 
 ---
 
@@ -20,17 +19,6 @@ Repository lưu trữ mã nguồn thiết kế FPGA và báo cáo môn **Thực 
 - **Reset & Hiển thị trạng thái:** Nút `BTN3` đưa hệ thống về trạng thái ban đầu; 4 LED đơn `LD4–LD7` báo kênh màu đang hoạt động và chế độ hiện hành.
 
 Toàn bộ cơ sở lý thuyết, sơ đồ khối, phân tích tham số, kết quả mô phỏng dạng sóng và thực nghiệm trên board được trình bày đầy đủ trong [**Báo cáo Thực tập cơ sở 2 (PDF)**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf) *(bao gồm cả nội dung file ràng buộc chân XDC ở Phụ lục C)*.
-
----
-
-## Thành phần chính trong Project
-
-- [`Bao_cao_TTCS2_PWM_LED_RGB.pdf`](./Bao_cao_TTCS2_PWM_LED_RGB.pdf) — Báo cáo hoàn chỉnh của đề tài (lý thuyết, thiết kế, mô phỏng, thực nghiệm & phụ lục mã nguồn).
-- [`pwm_rgb.xpr`](./pwm_rgb.xpr) — File project Vivado 2019.2.
-- [`pwm_rgb.srcs/sources_1/new/rgb_pwm_top.v`](./pwm_rgb.srcs/sources_1/new/rgb_pwm_top.v) — Mã nguồn thiết kế RTL chính (gồm `pwm_gen`, `debounce`, `rgb_pwm_top`).
-- [`pwm_rgb.srcs/sim_1/new/tb_rgb_pwm.v`](./pwm_rgb.srcs/sim_1/new/tb_rgb_pwm.v) — Testbench tự kiểm tra (`PASS/FAIL`) trên Vivado Simulator (`xsim`).
-
----
 
 ## Hướng dẫn chạy nhanh
 
