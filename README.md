@@ -4,7 +4,7 @@ Repository lưu trữ mã nguồn thiết kế FPGA và báo cáo môn **Thực 
 
 - **Trường / Khoa:** Học viện Kỹ thuật Mật mã — Khoa Điện tử Viễn thông
 - **Sinh viên thực hiện:** Nguyễn Văn Tài (`DT070140` — Lớp `L01`)
-- **Phần cứng & Công cụ:** Board **Digilent Arty A7-35T** (`xc7a35ticsg324-1L`) · **Xilinx Vivado 2019.2** · **Verilog HDL**
+- **Phần cứng & Công cụ:** Board **Digilent Arty A7-35T**  · **Xilinx Vivado 2019.2** · 
 
 📄 **Báo cáo chi tiết đề tài:** [**`Bao_cao_TTCS2_PWM_LED_RGB.pdf`**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf)
 
