@@ -7,12 +7,13 @@ Repository lưu trữ mã nguồn thiết kế FPGA và báo cáo môn **Thực 
 - **Phần cứng & Công cụ:** Board **Digilent Arty A7-35T**  · **Xilinx Vivado 2019.2** · 
 
 📄 **Báo cáo chi tiết đề tài:** [**`Bao_cao_TTCS2_PWM_LED_RGB.pdf`**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf)
-
+[Ảnh demo](https://github.com/ntai18/pwm_rgb/issues/1)
 ---
 
-https://github.com/ntai18/pwm_rgb/issues?q=is%3Aissue+state%3Aopen
 
-[Ảnh demo](https://github.com/ntai18/pwm_rgb/issues/1)
+
+
+
 ## Giới thiệu chung
 
 Đề tài thiết kế mạch số mức RTL bằng Verilog để điều khiển trộn màu cộng cho LED RGB `LD0` trên board Arty A7-35T bằng kỹ thuật điều chế độ rộng xung (**PWM 8-bit**, tần số **~996,5 Hz** từ xung nhịp hệ thống `100 MHz`, giới hạn độ rộng xung tối đa `50%` theo khuyến nghị của Digilent):
