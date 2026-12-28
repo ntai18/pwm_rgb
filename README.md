@@ -7,10 +7,10 @@ Repository lưu trữ mã nguồn thiết kế FPGA và báo cáo môn **Thực 
 - **Phần cứng & Công cụ:** Board **Digilent Arty A7-35T**  · **Xilinx Vivado 2019.2** · 
 
 📄 **Báo cáo chi tiết đề tài:** [**`Bao_cao_TTCS2_PWM_LED_RGB.pdf`**](./Bao_cao_TTCS2_PWM_LED_RGB.pdf)
+
+---
 [Ảnh demo](https://github.com/ntai18/pwm_rgb/issues/1)
 ---
-
-
 
 
 
